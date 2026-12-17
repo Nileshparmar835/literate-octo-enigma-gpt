@@ -7,7 +7,7 @@ description: Construct layered sets for a Chowk Classic short.
 
 Read README.md. Preserve the illustrated 2D style. Work on an episode copy.
 
-Use film.py to model the base, curbs and building fronts before small details. Check vehicle clearance and frame edges from the lowest camera. Add windows, cables and stalls where the camera sees them.
+Use the episode scene.py to model the base, curbs and building fronts before small details. Check vehicle clearance and frame edges from the lowest camera. Add windows, cables and stalls where the camera sees them.
 
 ## Check
 

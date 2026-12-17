@@ -1,6 +1,10 @@
+# Full-video entry point
+
+When the user requests an animation or invokes /direct-classic, open .claude/skills/direct-classic/SKILL.md and CLASSIC.md first. Execute the commands from the repository root. Use [stage-classic](.claude/skills/stage-classic/SKILL.md) and the shared Ghanti code. Keep the classic illustrated figures and original rendering pipeline across genres. Example-specific rebuild commands in README.md and STUDIO.md are only for reproducing those examples. Use the current episode slug for new work.
+
 # New animated episodes
 
-For a full video begin with direct-classic. Default to everyday Hindi narration and the original illustrated look across all genres. Read the relevant files below and follow the episode-specific instructions in STUDIO.md. Keep existing examples intact.
+For a full video begin with direct-classic. Default to everyday Hindi narration and the original illustrated look across all genres. Consult the relevant stage instructions below as needed. Keep existing examples intact.
 
 - [direct-classic](.claude/skills/direct-classic/SKILL.md) — Direct a new illustrated Hindi episode from a topic, script or reference clip.
 - [match-classic](.claude/skills/match-classic/SKILL.md) — Keep the reference drawing and camera style consistent across genres.

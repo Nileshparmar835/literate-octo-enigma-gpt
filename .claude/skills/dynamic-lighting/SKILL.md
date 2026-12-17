@@ -7,7 +7,7 @@ description: Animate light changes for a Chowk Classic short.
 
 Read README.md. Preserve the illustrated 2D style. Work on an episode copy.
 
-Tune the sky stops in film.py for each location. Carry a consistent sun direction into the contact shadows. Use glow on active lamps only.
+Tune the sky stops in the episode scene.py for each location. Carry a consistent sun direction into the contact shadows. Use glow on active lamps only.
 
 ## Check
 

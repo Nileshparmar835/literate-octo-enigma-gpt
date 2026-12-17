@@ -7,7 +7,7 @@ description: Control directional shutter for a Chowk Classic short.
 
 Read README.md. Preserve the illustrated 2D style. Work on an episode copy.
 
-Use paired transition angles in direct.py. In camera.pose keep sweeps to four frames around a cut. Check the directional blur in film.draw. Keep blur away from signs during reading holds.
+Keep fast movement brief and motivated. If necessary sample the local moving prop at two nearby poses and composite a faint trailing edge. Preserve sharp eyes and avoid full-frame blur on a cut.
 
 ## Check
 

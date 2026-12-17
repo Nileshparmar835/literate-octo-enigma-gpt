@@ -7,7 +7,7 @@ description: Block character performances for a Chowk Classic short.
 
 Read README.md. Preserve the illustrated 2D style. Work on an episode copy.
 
-In film.py annotate the motivation for each cue. Change mood in guy, then ease gaze and body lean between poses. Give the hand a separate timing offset for reactions.
+In the local paint function ease gaze and lean independently. Read stage-classic for gesture and grip timing.
 
 ## Check
 

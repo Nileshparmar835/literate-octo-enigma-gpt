@@ -1,7 +1,10 @@
 ---
 name: review-classic
-description: Verify a finished illustrated episode and its narration before release.
+description: Inspect each new episode against the two visual references and fix defects before delivery.
 ---
 
-From inside voice run python check.py Episode ../cache/Episode-picture.mp4. Use the actual pre-mux file. Inspect the QA report for stream durations, frame count, cue activity, pitch and tempo. Compare the first, midpoint and last frames of each shot and frames adjacent to cuts. Decode the whole film. Review hand contacts, eye line, floor contact, repeated scenery, flash frames and continuity of clue position.
-Watch once muted to identify the cause from pictures and once audio-only to identify the answer from speech. Log which checks were actually performed. Correct errors in source and rerender affected work. Deliver the film, contact sheet, script, dry voice, mix, subtitles and timing log. Keep source and model license with the project. Report timing or style differences plainly.
+Compare docs/Classic-Opening.jpg and Dastak-Storyboard.jpg to all cache/SLUG/board-*.jpg pages. Write episodes/SLUG/review.md with one row per numbered shot. Record frame range, visible action, reference example, issue, correction and recheck. The last frame of the film intentionally fades.
+
+Check at thumbnail size for silhouette, mood, subject scale and a clear clue. Inspect close-ups at full size for displaced limbs, detached props, disappearing outlines, duplicated faces and collisions. Look at both sides of each cut. Verify unique landmarks, screen direction, wind, light source and shadows. Repair a repeated camera path or unexplained location jump at the source.
+Play proof.mp4 when possible. Read the shot IDs in shots.json against takes.json. Check that a listener can follow the cause, that sounds match contacts and that consonants survive the score. If playback is unavailable, inspect decoded frames and timing and mark listening pending.
+Read candidate.json after rendering. Validate the last reveal in the actual MP4. A technical pass only confirms decode, duration, frame count, stereo, format and simple image continuity. It cannot certify drawing quality, emotional delivery or style similarity. Regenerate both boards and footage after fixing defects.

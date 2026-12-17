@@ -7,7 +7,7 @@ description: Differentiate recurring friends for a Chowk Classic short.
 
 Read README.md. Preserve the illustrated 2D style. Work on an episode copy.
 
-In film.py give each actor a silhouette, accessory, expression range and palette. Save front, profile and driving views. Compare identities at phone size.
+In the episode scene.py give each actor a silhouette, accessory, expression range and palette. Save front, profile and driving views. Compare identities at phone size.
 
 ## Check
 

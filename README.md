@@ -1,4 +1,6 @@
 # Chowk · Illustrated Hindi stories
+**New episodes in Claude Code** — [Start here](CLASSIC.md). Use the shared Ghanti renderer with /direct-classic. The examples below rebuild individual older films.
+
 
 [Three Knocks • horror film](voice/Dastak-Hindi.mp4) · [32 shots and rebuild instructions](STUDIO.md) · [Teen Yaar with narration](voice/Teen-Yaar-Hindi.mp4) · [Claude workflows](CLAUDE.md)
 

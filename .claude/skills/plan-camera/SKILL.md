@@ -1,14 +1,7 @@
 ---
 name: plan-camera
-description: Choose lenses and framing for a Chowk Classic short.
+description: Design camera movement for new classic episodes.
 ---
 
-# Choose lenses and framing
-
-Read README.md. Preserve the illustrated 2D style. Work on an episode copy.
-
-Edit moves in direct.py as two (x, y, zoom, roll) groups per shot. Work at 450 by 800. Pair outgoing and incoming whip angles. Run python direct.py and inspect docs/CameraFrames.csv.
-
-## Check
-
-The new angle reveals something hidden by the previous view. Record the result in the episode log with a frame or source.
+Use the S rows in the local scene.py. Read CLASSIC.md and compare episodes/ghanti/scene.py. For each shot record what is revealed, where the viewer looks next and what motivates the move. Plot center start and end and zoom. Use a wide establishing move, a controlled clue insert, a reaction and a steady evidence shot when appropriate. Alternate shot scale and hold still when the clue needs time. Maintain the side of an exit or a pursuing figure.
+For a pan use signed horizontal travel. For a crane or tilt use the optional vertical travel. Track the subject independently of the background. Check for uncovered stage edges and clipped hands at the widest angle. Run the board command. Review each pair of neighboring rows together. Rewrite any move that obscures the answer.

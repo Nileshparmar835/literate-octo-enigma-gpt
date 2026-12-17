@@ -7,7 +7,7 @@ description: Plan cuts from story beats for a Chowk Classic short.
 
 Read README.md. Preserve the illustrated 2D style. Work on an episode copy.
 
-Map each timeline row to a zero-based scene_fn branch in film.py. Specify entry direction, gaze, action, exit and the next cut. Time each row in multiples of 1/30 second.
+Map each spoken cue to one or more S rows in the episode scene.py. Mark location, action, eye line, hand contact, light, sound and the exact change across each cut.
 
 ## Check
 
