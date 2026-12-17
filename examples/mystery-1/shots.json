@@ -1,0 +1,227 @@
+[
+  {
+    "shot": 1,
+    "beat": "hook",
+    "first": 0,
+    "endExclusive": 94,
+    "visual": "खाली सीट पर ताज़ा टिकट",
+    "camera": "Detail to wide",
+    "sound": "मशीन की खट"
+  },
+  {
+    "shot": 2,
+    "beat": "hook",
+    "first": 94,
+    "endExclusive": 187,
+    "visual": "खाली सीट पर ताज़ा टिकट",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 3,
+    "beat": "setup",
+    "first": 187,
+    "endExclusive": 258,
+    "visual": "टिकट पर स्कूल का नाम",
+    "camera": "Side pan",
+    "sound": "इंजन की घरघराहट"
+  },
+  {
+    "shot": 4,
+    "beat": "setup",
+    "first": 258,
+    "endExclusive": 330,
+    "visual": "टिकट पर स्कूल का नाम",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 5,
+    "beat": "setup",
+    "first": 330,
+    "endExclusive": 401,
+    "visual": "टिकट पर स्कूल का नाम",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 6,
+    "beat": "anomaly",
+    "first": 401,
+    "endExclusive": 495,
+    "visual": "जंग लगा स्कूल का ताला",
+    "camera": "Slow push",
+    "sound": "हवा"
+  },
+  {
+    "shot": 7,
+    "beat": "anomaly",
+    "first": 495,
+    "endExclusive": 588,
+    "visual": "जंग लगा स्कूल का ताला",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 8,
+    "beat": "clue",
+    "first": 588,
+    "endExclusive": 682,
+    "visual": "सिक्के और खिड़की की रबर",
+    "camera": "Insert and hold",
+    "sound": "सिक्कों की खनक"
+  },
+  {
+    "shot": 9,
+    "beat": "clue",
+    "first": 682,
+    "endExclusive": 775,
+    "visual": "सिक्के और खिड़की की रबर",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 10,
+    "beat": "suspicion",
+    "first": 775,
+    "endExclusive": 846,
+    "visual": "आईने से देखते इंस्पेक्टर की आँखें",
+    "camera": "Reaction close-up",
+    "sound": "सीट की चर्र"
+  },
+  {
+    "shot": 11,
+    "beat": "suspicion",
+    "first": 846,
+    "endExclusive": 917,
+    "visual": "आईने से देखते इंस्पेक्टर की आँखें",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 12,
+    "beat": "suspicion",
+    "first": 917,
+    "endExclusive": 988,
+    "visual": "आईने से देखते इंस्पेक्टर की आँखें",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 13,
+    "beat": "reversal",
+    "first": 988,
+    "endExclusive": 1068,
+    "visual": "पलटती पर्ची",
+    "camera": "Whip to source",
+    "sound": "ब्रेक"
+  },
+  {
+    "shot": 14,
+    "beat": "reversal",
+    "first": 1068,
+    "endExclusive": 1149,
+    "visual": "पलटती पर्ची",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 15,
+    "beat": "discovery",
+    "first": 1149,
+    "endExclusive": 1215,
+    "visual": "टिकट की पीठ पर नीली लिखावट",
+    "camera": "Follow action",
+    "sound": "हल्का विराम"
+  },
+  {
+    "shot": 16,
+    "beat": "discovery",
+    "first": 1215,
+    "endExclusive": 1282,
+    "visual": "टिकट की पीठ पर नीली लिखावट",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 17,
+    "beat": "proof",
+    "first": 1282,
+    "endExclusive": 1353,
+    "visual": "कॉपी में तारीख़वार टिकटें",
+    "camera": "Over shoulder",
+    "sound": "पन्ना पलटना"
+  },
+  {
+    "shot": 18,
+    "beat": "proof",
+    "first": 1353,
+    "endExclusive": 1425,
+    "visual": "कॉपी में तारीख़वार टिकटें",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 19,
+    "beat": "proof",
+    "first": 1425,
+    "endExclusive": 1496,
+    "visual": "कॉपी में तारीख़वार टिकटें",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 20,
+    "beat": "reveal",
+    "first": 1496,
+    "endExclusive": 1567,
+    "visual": "एक जैसी मुस्कान वाले दो चेहरे",
+    "camera": "Match back to clue",
+    "sound": "बंसी"
+  },
+  {
+    "shot": 21,
+    "beat": "reveal",
+    "first": 1567,
+    "endExclusive": 1639,
+    "visual": "एक जैसी मुस्कान वाले दो चेहरे",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 22,
+    "beat": "reveal",
+    "first": 1639,
+    "endExclusive": 1710,
+    "visual": "एक जैसी मुस्कान वाले दो चेहरे",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 23,
+    "beat": "payoff",
+    "first": 1710,
+    "endExclusive": 1790,
+    "visual": "खिड़की के दोनों तरफ़ उठे हाथ",
+    "camera": "Slow pullback",
+    "sound": "बस दूर जाती है"
+  },
+  {
+    "shot": 24,
+    "beat": "payoff",
+    "first": 1790,
+    "endExclusive": 1870,
+    "visual": "खिड़की के दोनों तरफ़ उठे हाथ",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 25,
+    "beat": "payoff",
+    "first": 1870,
+    "endExclusive": 1950,
+    "visual": "खिड़की के दोनों तरफ़ उठे हाथ",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  }
+]

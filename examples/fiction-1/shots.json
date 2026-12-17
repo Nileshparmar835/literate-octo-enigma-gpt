@@ -1,0 +1,236 @@
+[
+  {
+    "shot": 1,
+    "beat": "hook",
+    "first": 0,
+    "endExclusive": 67,
+    "visual": "शीशे के पीछे चमकती घड़ियाँ",
+    "camera": "Detail to wide",
+    "sound": "उलटी टिक टिक"
+  },
+  {
+    "shot": 2,
+    "beat": "hook",
+    "first": 67,
+    "endExclusive": 134,
+    "visual": "शीशे के पीछे चमकती घड़ियाँ",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 3,
+    "beat": "hook",
+    "first": 134,
+    "endExclusive": 201,
+    "visual": "शीशे के पीछे चमकती घड़ियाँ",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 4,
+    "beat": "setup",
+    "first": 201,
+    "endExclusive": 268,
+    "visual": "गले में प्रतियोगी का कार्ड",
+    "camera": "Side pan",
+    "sound": "दूर से तालियाँ"
+  },
+  {
+    "shot": 5,
+    "beat": "setup",
+    "first": 268,
+    "endExclusive": 336,
+    "visual": "गले में प्रतियोगी का कार्ड",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 6,
+    "beat": "setup",
+    "first": 336,
+    "endExclusive": 403,
+    "visual": "गले में प्रतियोगी का कार्ड",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 7,
+    "beat": "anomaly",
+    "first": 403,
+    "endExclusive": 497,
+    "visual": "खाली बोतल",
+    "camera": "Slow push",
+    "sound": "काँच की खनक"
+  },
+  {
+    "shot": 8,
+    "beat": "anomaly",
+    "first": 497,
+    "endExclusive": 591,
+    "visual": "खाली बोतल",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 9,
+    "beat": "clue",
+    "first": 591,
+    "endExclusive": 665,
+    "visual": "बोतल में घूमती सुनहरी रोशनी",
+    "camera": "Insert and hold",
+    "sound": "फुसफुसाहट"
+  },
+  {
+    "shot": 10,
+    "beat": "clue",
+    "first": 665,
+    "endExclusive": 738,
+    "visual": "बोतल में घूमती सुनहरी रोशनी",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 11,
+    "beat": "suspicion",
+    "first": 738,
+    "endExclusive": 826,
+    "visual": "शीशे में ट्रॉफ़ी",
+    "camera": "Reaction close-up",
+    "sound": "तालियाँ"
+  },
+  {
+    "shot": 12,
+    "beat": "suspicion",
+    "first": 826,
+    "endExclusive": 913,
+    "visual": "शीशे में ट्रॉफ़ी",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 13,
+    "beat": "reversal",
+    "first": 913,
+    "endExclusive": 989,
+    "visual": "खुले होंठ और खाली मंच",
+    "camera": "Whip to source",
+    "sound": "संगीत अचानक रुकता है"
+  },
+  {
+    "shot": 14,
+    "beat": "reversal",
+    "first": 989,
+    "endExclusive": 1065,
+    "visual": "खुले होंठ और खाली मंच",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 15,
+    "beat": "reversal",
+    "first": 1065,
+    "endExclusive": 1141,
+    "visual": "खुले होंठ और खाली मंच",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 16,
+    "beat": "discovery",
+    "first": 1141,
+    "endExclusive": 1221,
+    "visual": "बोतल में दादी की परछाईं",
+    "camera": "Follow action",
+    "sound": "दूर की लोरी"
+  },
+  {
+    "shot": 17,
+    "beat": "discovery",
+    "first": 1221,
+    "endExclusive": 1302,
+    "visual": "बोतल में दादी की परछाईं",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 18,
+    "beat": "discovery",
+    "first": 1302,
+    "endExclusive": 1382,
+    "visual": "बोतल में दादी की परछाईं",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 19,
+    "beat": "proof",
+    "first": 1382,
+    "endExclusive": 1476,
+    "visual": "ढक्कन से निकलते सुर",
+    "camera": "Over shoulder",
+    "sound": "ढक्कन की खट"
+  },
+  {
+    "shot": 20,
+    "beat": "proof",
+    "first": 1476,
+    "endExclusive": 1570,
+    "visual": "ढक्कन से निकलते सुर",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 21,
+    "beat": "reveal",
+    "first": 1570,
+    "endExclusive": 1637,
+    "visual": "खाली शीशा और मुस्कान",
+    "camera": "Match back to clue",
+    "sound": "लोरी लौटती है"
+  },
+  {
+    "shot": 22,
+    "beat": "reveal",
+    "first": 1637,
+    "endExclusive": 1705,
+    "visual": "खाली शीशा और मुस्कान",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 23,
+    "beat": "reveal",
+    "first": 1705,
+    "endExclusive": 1772,
+    "visual": "खाली शीशा और मुस्कान",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 24,
+    "beat": "payoff",
+    "first": 1772,
+    "endExclusive": 1861,
+    "visual": "मंच के नीचे साथ गाते दोनों",
+    "camera": "Slow pullback",
+    "sound": "ताली"
+  },
+  {
+    "shot": 25,
+    "beat": "payoff",
+    "first": 1861,
+    "endExclusive": 1951,
+    "visual": "मंच के नीचे साथ गाते दोनों",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 26,
+    "beat": "payoff",
+    "first": 1951,
+    "endExclusive": 2040,
+    "visual": "मंच के नीचे साथ गाते दोनों",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  }
+]

@@ -1,0 +1,245 @@
+[
+  {
+    "shot": 1,
+    "beat": "hook",
+    "first": 0,
+    "endExclusive": 94,
+    "visual": "ताले से नोटों की गड्डी तक",
+    "camera": "Detail to wide",
+    "sound": "ताले की खट"
+  },
+  {
+    "shot": 2,
+    "beat": "hook",
+    "first": 94,
+    "endExclusive": 188,
+    "visual": "ताले से नोटों की गड्डी तक",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 3,
+    "beat": "setup",
+    "first": 188,
+    "endExclusive": 259,
+    "visual": "बही में तीन लाल निशान",
+    "camera": "Side pan",
+    "sound": "पेंसिल की खरोंच"
+  },
+  {
+    "shot": 4,
+    "beat": "setup",
+    "first": 259,
+    "endExclusive": 331,
+    "visual": "बही में तीन लाल निशान",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 5,
+    "beat": "setup",
+    "first": 331,
+    "endExclusive": 402,
+    "visual": "बही में तीन लाल निशान",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 6,
+    "beat": "anomaly",
+    "first": 402,
+    "endExclusive": 482,
+    "visual": "सौ के नोट का मुड़ा कोना",
+    "camera": "Slow push",
+    "sound": "काग़ज़ की फड़फड़ाहट"
+  },
+  {
+    "shot": 7,
+    "beat": "anomaly",
+    "first": 482,
+    "endExclusive": 563,
+    "visual": "सौ के नोट का मुड़ा कोना",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 8,
+    "beat": "clue",
+    "first": 563,
+    "endExclusive": 639,
+    "visual": "दरार पर लाल रेशा",
+    "camera": "Insert and hold",
+    "sound": "दूर से चूँ चूँ"
+  },
+  {
+    "shot": 9,
+    "beat": "clue",
+    "first": 639,
+    "endExclusive": 715,
+    "visual": "दरार पर लाल रेशा",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 10,
+    "beat": "clue",
+    "first": 715,
+    "endExclusive": 791,
+    "visual": "दरार पर लाल रेशा",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 11,
+    "beat": "suspicion",
+    "first": 791,
+    "endExclusive": 865,
+    "visual": "स्वेटर से झुकी नज़रों तक",
+    "camera": "Reaction close-up",
+    "sound": "फुसफुसाहट"
+  },
+  {
+    "shot": 12,
+    "beat": "suspicion",
+    "first": 865,
+    "endExclusive": 938,
+    "visual": "स्वेटर से झुकी नज़रों तक",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 13,
+    "beat": "reversal",
+    "first": 938,
+    "endExclusive": 1014,
+    "visual": "मुहर के पास नाम वाली पर्ची",
+    "camera": "Whip to source",
+    "sound": "कलम की आवाज़"
+  },
+  {
+    "shot": 14,
+    "beat": "reversal",
+    "first": 1014,
+    "endExclusive": 1090,
+    "visual": "मुहर के पास नाम वाली पर्ची",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 15,
+    "beat": "reversal",
+    "first": 1090,
+    "endExclusive": 1166,
+    "visual": "मुहर के पास नाम वाली पर्ची",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 16,
+    "beat": "discovery",
+    "first": 1166,
+    "endExclusive": 1237,
+    "visual": "खिड़की से टहनी की ओर",
+    "camera": "Follow action",
+    "sound": "पत्तों की सरसराहट"
+  },
+  {
+    "shot": 17,
+    "beat": "discovery",
+    "first": 1237,
+    "endExclusive": 1309,
+    "visual": "खिड़की से टहनी की ओर",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 18,
+    "beat": "discovery",
+    "first": 1309,
+    "endExclusive": 1380,
+    "visual": "खिड़की से टहनी की ओर",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 19,
+    "beat": "proof",
+    "first": 1380,
+    "endExclusive": 1447,
+    "visual": "गोल फ़्रेम में तीन हरे नोट",
+    "camera": "Over shoulder",
+    "sound": "चिड़िया की पुकार"
+  },
+  {
+    "shot": 20,
+    "beat": "proof",
+    "first": 1447,
+    "endExclusive": 1514,
+    "visual": "गोल फ़्रेम में तीन हरे नोट",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 21,
+    "beat": "proof",
+    "first": 1514,
+    "endExclusive": 1581,
+    "visual": "गोल फ़्रेम में तीन हरे नोट",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 22,
+    "beat": "reveal",
+    "first": 1581,
+    "endExclusive": 1653,
+    "visual": "चोंच में काग़ज़ और पीछे दराज़",
+    "camera": "Match back to clue",
+    "sound": "पंख फड़फड़ाते हैं"
+  },
+  {
+    "shot": 23,
+    "beat": "reveal",
+    "first": 1653,
+    "endExclusive": 1724,
+    "visual": "चोंच में काग़ज़ और पीछे दराज़",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 24,
+    "beat": "reveal",
+    "first": 1724,
+    "endExclusive": 1796,
+    "visual": "चोंच में काग़ज़ और पीछे दराज़",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 25,
+    "beat": "payoff",
+    "first": 1796,
+    "endExclusive": 1867,
+    "visual": "लाल ऊन से हाथ जोड़ते रवि तक",
+    "camera": "Slow pullback",
+    "sound": "धीमी बंसी"
+  },
+  {
+    "shot": 26,
+    "beat": "payoff",
+    "first": 1867,
+    "endExclusive": 1939,
+    "visual": "लाल ऊन से हाथ जोड़ते रवि तक",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 27,
+    "beat": "payoff",
+    "first": 1939,
+    "endExclusive": 2010,
+    "visual": "लाल ऊन से हाथ जोड़ते रवि तक",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  }
+]
