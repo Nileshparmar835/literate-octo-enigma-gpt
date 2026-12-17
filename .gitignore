@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+cache/
+.env
+.env.*
+silent.mp4
+/mela.wav
+/Teen-Yaar-Classic.mp4
