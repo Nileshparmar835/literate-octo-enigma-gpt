@@ -3,6 +3,9 @@ name: direct-classic
 description: Make a complete Hindi illustrated story video in the Ghanti and Dastak style. Use for /direct-classic, horror, mystery, comedy, fiction or a new animated short.
 ---
 
+Read docs/Direction.md and open docs/Chham-Opening.jpg as an image. Compare the blocking code in episodes/chham/scene.py. For each narrated action show a physical change, then show who notices it. Include camera start and end, gesture, prop position and cut motivation in the shot plan. Inspect cache/SLUG/direction.json after board. Fix the listed shot numbers before rendering HD. Keep any deliberate quiet shots legible. Use blocking.move for new camera paths.
+
+
 Episode request: $ARGUMENTS
 
 Work from the repository root. If the request is for a script only, follow STORY.md and stop after writing. For video, execute the entire production below. Keep the existing examples unchanged. Read CLASSIC.md for the actual commands and data contracts.

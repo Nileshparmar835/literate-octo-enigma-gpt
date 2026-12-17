@@ -13,3 +13,5 @@ voice/models/onnx/vocoder.onnx
 voice/models/onnx/*.joining
 voice/takes/
 voice/auditions/
+
+/episodes/chham/mix.wav

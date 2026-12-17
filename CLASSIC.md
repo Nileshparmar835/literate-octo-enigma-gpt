@@ -1,5 +1,7 @@
 # Direct a new episode in Claude Code
 
+[Camera and acting guide](docs/Direction.md) · [Eight-shot example](docs/Chham-Opening.jpg). Before planning a new film, study the action and camera together. Use the shared renderer and check direction.json before delivery.
+
 Open the repository root. In a new Claude Code session try this request.
 
 > /direct-classic आख़िरी बस की खाली सीट पर एक नई हॉरर मिस्ट्री बनाओ। पहले स्क्रिप्ट और शॉट शीट दिखाओ, फिर काम जारी रखो। घंटी जैसे चेहरे, कैमरा और रात की रोशनी रखो। असली वजह अंत में दिखाओ। हिंदी में आवाज़, साउंड और पूरी HD MP4 दो।

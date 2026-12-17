@@ -2,6 +2,7 @@
 
 from film import *
 import film as f
+from blocking import travel
 
 copper = grad
 
@@ -805,12 +806,16 @@ def noise(w):
     return np.repeat(a[:, :, None], 3, 2)
 
 
-def draw(n, S, cuts, paint, w=720, legacy=False):
+def draw(n, S, cuts, paint, w=720, legacy=False, moves=None, locked=False):
     j = int(np.searchsorted(cuts, n, "right")) - 1
     i, r, k, x, y, a, b, d, *vertical = S[j]
     t = n / 30
     u = (n - cuts[j]) / (cuts[j + 1] - cuts[j])
-    q = 0.27 * u + 0.73 * ease(u)
+    mode, arc, roll = (moves or {}).get(k, ("glide", 0, 0))
+    q = 0.5 if locked else travel(u, mode)
+    if locked or mode == "hold":
+        arc = roll = 0
+    y += arc * sin(pi * q)
     h = w * 16 // 9
     surf = ca.ImageSurface(ca.FORMAT_RGB24, w, h)
     f.c = c = ca.Context(surf)
@@ -830,6 +835,7 @@ def draw(n, S, cuts, paint, w=720, legacy=False):
         225 + z,
         400,
         0.017 * sin(j + q * 2)
+        + roll * sin(pi * q)
         + (0.08 * sin(pi * u) if legacy and k in ["fall", "jump", "turn"] else 0),
         a + (b - a) * q,
     )

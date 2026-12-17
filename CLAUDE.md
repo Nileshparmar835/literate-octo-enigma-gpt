@@ -1,5 +1,7 @@
 # Full-video entry point
 
+[Camera and acting guide](docs/Direction.md) · [Eight-shot example](docs/Chham-Opening.jpg). Before planning a new film, study the action and camera together. Use the shared renderer and check direction.json before delivery.
+
 When the user requests an animation or invokes /direct-classic, open .claude/skills/direct-classic/SKILL.md and CLASSIC.md first. Execute the commands from the repository root. Use [stage-classic](.claude/skills/stage-classic/SKILL.md) and the shared Ghanti code. Keep the classic illustrated figures and original rendering pipeline across genres. Example-specific rebuild commands in README.md and STUDIO.md are only for reproducing those examples. Use the current episode slug for new work.
 
 # New animated episodes

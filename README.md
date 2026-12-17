@@ -1,4 +1,6 @@
 # Chowk · Illustrated Hindi stories
+
+[Camera and acting guide](docs/Direction.md) · [Eight-shot example](docs/Chham-Opening.jpg). Before planning a new film, study the action and camera together. Use the shared renderer and check direction.json before delivery.
 **New episodes in Claude Code** — [Start here](CLASSIC.md). Use the shared Ghanti renderer with /direct-classic. The examples below rebuild individual older films.
 
 

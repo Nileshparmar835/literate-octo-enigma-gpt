@@ -5,6 +5,7 @@ import argparse, json, re, runpy, subprocess, wave
 from pathlib import Path
 import cv2, numpy as np
 from classic_art import draw
+from shot_review import report
 
 
 def require(ok, msg):
@@ -63,8 +64,17 @@ def load(slug):
     rows = mod["S"]
     cuts = timeline(rows, takes, seconds)
 
-    def frame(i, width):
-        return draw(i, rows, cuts, mod["paint"], width, slug == "ghanti")
+    def frame(i, width, locked=False):
+        return draw(
+            i,
+            rows,
+            cuts,
+            mod["paint"],
+            width,
+            slug == "ghanti",
+            mod.get("MOVES"),
+            locked,
+        )
 
     out = Path("cache") / slug
     out.mkdir(parents=True, exist_ok=True)
@@ -186,6 +196,8 @@ def fingerprint(folder):
         [
             Path("classic.py"),
             Path("classic_art.py"),
+            Path("blocking.py"),
+            Path("shot_review.py"),
             Path("film.py"),
             Path("camera.py"),
             *folder.rglob("*"),
@@ -217,10 +229,16 @@ def produce(slug, mode):
         for path in out.glob("board-*.jpg"):
             path.unlink()
         board(out, rows, cuts, frame)
+        report(out, rows, cuts, frame)
     else:
         fresh("board")
         if mode == "render":
             fresh("proof")
+            issues = report(out, rows, cuts, frame)
+            require(
+                not issues,
+                "Review direction.json and restage the flagged sequences before HD export.",
+            )
         render(folder, out, cuts, frame, mode == "proof")
     require(key == fingerprint(folder), "Inputs changed during build")
     (out / (mode + ".sha256")).write_text(key)
