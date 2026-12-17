@@ -21,7 +21,7 @@ If you already have Ollama running locally with a Hindi-capable model installed,
 
     python story.py horror --topic "बंद सिनेमा की आखिरी टिकट" --model MODEL_NAME --seconds 70 --out cinema
 
-This uses the loopback API on port 11434. No model is bundled. Review the result manually. Invalid structure raises an error and never silently falls back to a preset.
+This uses the loopback API on port 11434. The optional Ollama writing model is separate from the bundled Supertonic speech models. Review the result manually. Invalid structure raises an error and never silently falls back to a preset.
 
 ## Offline adaptations
 
@@ -34,4 +34,4 @@ The seven authored plots live in plots.txt. Seeds 0 and 1 select hospital or doo
 
 Hindi.txt contains narration without labels. Hindi.srt has estimated subtitle timings. Storyboard.md lists ten beats. shots.json splits the beats into suggested camera shots at 30 fps. story.json is the editable draft. Use --seconds between 30 and 300 to override estimated time. This changes pacing only for existing text. Rewrite the script if the speed warning appears.
 
-The parser checks structure and timing. A human or agent must review the logic, originality and Hindi. The generated plans do not replace the existing Teen Yaar scenes. New characters, artwork, camera tracks, sound cues and animation still need direction before rendering. No narration is synthesized.
+The parser checks structure and timing. A human or agent must review the logic, originality and Hindi. The generated plans do not replace the existing Teen Yaar scenes. New characters, artwork, camera tracks, sound cues and animation still need direction before rendering. For a separate Hindi audio pass, follow voice/README.md.

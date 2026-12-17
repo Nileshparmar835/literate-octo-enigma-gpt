@@ -1,8 +1,21 @@
+# New animated episodes
+
+For a full video begin with direct-classic. Default to everyday Hindi narration and the original illustrated look across all genres. Read the relevant files below and follow the episode-specific instructions in STUDIO.md. Keep existing examples intact.
+
+- [direct-classic](.claude/skills/direct-classic/SKILL.md) — Direct a new illustrated Hindi episode from a topic, script or reference clip.
+- [match-classic](.claude/skills/match-classic/SKILL.md) — Keep the reference drawing and camera style consistent across genres.
+- [direct-horror](.claude/skills/direct-horror/SKILL.md) — Stage a scary story with a readable ending in the familiar illustrated style.
+- [direct-mystery](.claude/skills/direct-mystery/SKILL.md) — Stage clues, a plausible false lead and the final visual proof.
+- [direct-fiction](.claude/skills/direct-fiction/SKILL.md) — Direct everyday fiction, travel, friendship, comedy and emotional stories.
+- [perform-horror](.claude/skills/perform-horror/SKILL.md) — Shape a restrained, expressive Hindi horror read with local Supertonic.
+- [score-horror](.claude/skills/score-horror/SKILL.md) — Place original effects and silence around a horror performance.
+- [review-classic](.claude/skills/review-classic/SKILL.md) — Verify a finished illustrated episode and its narration before release.
+
 # Chowk Classic
  
 For script requests read STORY.md and use [write-original-story](.claude/skills/write-original-story/SKILL.md) followed by [audit-mystery](.claude/skills/audit-mystery/SKILL.md). Use these before any film-specific instructions below. Keep new outputs separate from the existing movie.
 
-Read README.md. Start with the reference sheets and identify the clue, camera view and reaction for every beat. Default to illustrated backgrounds and outlined figures. Keep voice off until requested.
+Read README.md. Start with the reference sheets and identify the clue, camera view and reaction for every beat. Default to illustrated backgrounds and outlined figures. For Hindi voiced episodes use [narrate-hindi](.claude/skills/narrate-hindi/SKILL.md) and voice/README.md. Keep script-only drafts silent.
 
 - [Research a Hindi fiction premise](.claude/skills/research-premise/SKILL.md)
 - [Write an everyday Hindi mystery](.claude/skills/write-hindi-fiction/SKILL.md)

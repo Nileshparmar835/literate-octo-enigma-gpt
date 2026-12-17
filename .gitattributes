@@ -1,0 +1,5 @@
+voice/models/** -text
+*.wav binary
+*.mp4 binary
+*.mp3 binary
+*.jpg binary

@@ -325,7 +325,7 @@ def person(x, y, m, t, mood, look=0, tilt=0, hands=None, ride=False, kit=None):
             O(x + look * 2 + 1, 3, 1, 1, cream, None)
         if not happy:
             L(
-                [x - 7, -7 + i * (5 if mood == "doubt" else 1), x + 6, -9 - i * 3],
+                [x - 7, -7 + i * (-5 if mood == "sad" else (5 if mood == "doubt" else 1)), x + 6, -9 + i * 4 if mood == "sad" else -9 - i * 3],
                 ink,
                 2.6,
             )

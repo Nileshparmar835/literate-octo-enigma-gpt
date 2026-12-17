@@ -7,3 +7,9 @@ cache/
 silent.mp4
 /mela.wav
 /Teen-Yaar-Classic.mp4
+
+voice/models/onnx/vector_estimator.onnx
+voice/models/onnx/vocoder.onnx
+voice/models/onnx/*.joining
+voice/takes/
+voice/auditions/

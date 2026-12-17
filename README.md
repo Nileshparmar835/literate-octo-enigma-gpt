@@ -1,12 +1,20 @@
-# Teen Yaar Classic
- 
+# Chowk · Illustrated Hindi stories
+
+[Three Knocks • horror film](voice/Dastak-Hindi.mp4) · [32 shots and rebuild instructions](STUDIO.md) · [Teen Yaar with narration](voice/Teen-Yaar-Hindi.mp4) · [Claude workflows](CLAUDE.md)
+
+All 26 upstream Supertonic model files are included in voice/models. The first local voice run verifies the files and joins the two split networks. See [license](voice/models/LICENSE).
+
+## Teen Yaar Classic
+
+**Expressive Hindi edition** — [Voice setup and commands](voice/README.md) · [Narration script](voice/teen-yaar.json) · [Five voice presets](voice/Five-Voices.mp3)
+
 [Watch the demo](demo/Teen-Yaar-Classic.mp4) · [Preview sheet](Teen-Yaar-Classic-Preview.jpg) · [Hindi sample](Kamra-Zero.txt) · [Storyboard](Kamra-Zero-Storyboard.md) · [Writing guide](STORY.md)
 
 ![Teen Yaar storyboard](Teen-Yaar-Classic-Preview.jpg)
- 
+
 For new horror, mystery and fiction scripts, start with [STORY.md](STORY.md). The film rebuild below applies to Teen Yaar only.
 
-Three friends travel to the kite fair. The auto driver wins by taking the overbridge while a train delays his friends. The fictional route is shown from above at 34 seconds. Running time is 49.5 seconds, 25 shots, 30 fps, 720 × 1280. All drawing is procedural 2D with layered perspective. No voice track.
+Three friends travel to the kite fair. The auto driver wins by taking the overbridge while a train delays his friends. The fictional route is shown from above at 34 seconds. Running time is 49.5 seconds, 25 shots, 30 fps, 720 × 1280. All drawing is procedural 2D with layered perspective. The original demo below is the clean version. The Hindi edition is generated in voice.
 
 ## Build on Linux or WSL
 
@@ -26,7 +34,7 @@ The final MP4 and stereo mix are in the demo folder. finish.py checks the two st
 
 ## Keep the illustrated style
 
-Use CLAUDE.md for the 31 local workflows. Copy the project before adapting it. The timeline rows hold seconds, optional story notes and shot descriptions. Notes are not burned in as subtitles. Signs and dialogue cards are drawn in film.py. Edit scene_fn, the individual location drawings and the matching moves in direct.py together. Update music.py for retimed bells and effects. Camera positions are measured in a 450 × 800 drawing space. Use an explicit front or side redraw for an angle change. Preview the 25-shot grid before rendering. Adapt the column count in finish.py if the new shot count isn't a multiple of five.
+Use CLAUDE.md for the 34 local workflows. Copy the project before adapting it. The timeline rows hold seconds, optional story notes and shot descriptions. Notes are not burned in as subtitles. Signs and dialogue cards are drawn in film.py. Edit scene_fn, the individual location drawings and the matching moves in direct.py together. Update music.py for retimed bells and effects. Camera positions are measured in a 450 × 800 drawing space. Use an explicit front or side redraw for an angle change. Preview the 25-shot grid before rendering. Adapt the column count in finish.py if the new shot count isn't a multiple of five.
 
 With a populated cache, python film.py 7 9 rerenders just two zero-based shots. Then run python finish.py again. Use a full build after timing edits. review.py flags upper-frame similarities with the Classic baseline for visual review. An unchanged build should match itself. Crowds, sky and camera framing can change the hash, so verify background reuse by eye.
 

@@ -1,0 +1,54 @@
+{
+  "voice": {
+    "file": "Dastak-Voice.wav",
+    "seconds": 61.5,
+    "pitch_Hz": [
+      92.0,
+      139.3,
+      189.7
+    ],
+    "voiced_fraction": 0.346,
+    "pauses_per_min": 23.4,
+    "rms_db": -18.1
+  },
+  "cue_count": 20,
+  "rms_per_cue": [
+    -16.4,
+    -16.2,
+    -16.2,
+    -16.1,
+    -17.4,
+    -17.6,
+    -16.4,
+    -16.0,
+    -16.7,
+    -15.3,
+    -17.4,
+    -15.4,
+    -15.4,
+    -16.4,
+    -15.9,
+    -16.2,
+    -16.4,
+    -16.4,
+    -17.8,
+    -16.1
+  ],
+  "max_tempo": 1.032,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "duration": "61.500000",
+      "nb_frames": "1845"
+    },
+    {
+      "codec_name": "aac",
+      "channels": 2,
+      "duration": "61.500000",
+      "nb_frames": "2650"
+    }
+  ],
+  "video_hash": "SHA256=4f443461e57b68b3dc5bcf8014aae5589ac038dcc0e34bfd0217a0094c5a9929"
+}
