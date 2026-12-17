@@ -1,0 +1,272 @@
+[
+  {
+    "shot": 1,
+    "beat": "hook",
+    "first": 0,
+    "endExclusive": 76,
+    "visual": "काले फ़ोन पर चमकता शून्य",
+    "camera": "Detail to wide",
+    "sound": "फ़ोन की घंटी"
+  },
+  {
+    "shot": 2,
+    "beat": "hook",
+    "first": 76,
+    "endExclusive": 151,
+    "visual": "काले फ़ोन पर चमकता शून्य",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 3,
+    "beat": "hook",
+    "first": 151,
+    "endExclusive": 227,
+    "visual": "काले फ़ोन पर चमकता शून्य",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 4,
+    "beat": "setup",
+    "first": 227,
+    "endExclusive": 294,
+    "visual": "उँगली एक नंबर पर रुकती है",
+    "camera": "Side pan",
+    "sound": "पन्ने पलटना"
+  },
+  {
+    "shot": 5,
+    "beat": "setup",
+    "first": 294,
+    "endExclusive": 360,
+    "visual": "उँगली एक नंबर पर रुकती है",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 6,
+    "beat": "setup",
+    "first": 360,
+    "endExclusive": 427,
+    "visual": "उँगली एक नंबर पर रुकती है",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 7,
+    "beat": "anomaly",
+    "first": 427,
+    "endExclusive": 494,
+    "visual": "रिसीवर के पास तना चेहरा",
+    "camera": "Slow push",
+    "sound": "तीन खटके"
+  },
+  {
+    "shot": 8,
+    "beat": "anomaly",
+    "first": 494,
+    "endExclusive": 561,
+    "visual": "रिसीवर के पास तना चेहरा",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 9,
+    "beat": "anomaly",
+    "first": 561,
+    "endExclusive": 628,
+    "visual": "रिसीवर के पास तना चेहरा",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 10,
+    "beat": "clue",
+    "first": 628,
+    "endExclusive": 699,
+    "visual": "काँपता हुआ तस्वीर का फ़्रेम",
+    "camera": "Insert and hold",
+    "sound": "धातु की गूँज"
+  },
+  {
+    "shot": 11,
+    "beat": "clue",
+    "first": 699,
+    "endExclusive": 770,
+    "visual": "काँपता हुआ तस्वीर का फ़्रेम",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 12,
+    "beat": "clue",
+    "first": 770,
+    "endExclusive": 841,
+    "visual": "काँपता हुआ तस्वीर का फ़्रेम",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 13,
+    "beat": "suspicion",
+    "first": 841,
+    "endExclusive": 908,
+    "visual": "पुरानी तस्वीर में लिफ्ट का दरवाज़ा",
+    "camera": "Reaction close-up",
+    "sound": "धीमा कंपन"
+  },
+  {
+    "shot": 14,
+    "beat": "suspicion",
+    "first": 908,
+    "endExclusive": 975,
+    "visual": "पुरानी तस्वीर में लिफ्ट का दरवाज़ा",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 15,
+    "beat": "suspicion",
+    "first": 975,
+    "endExclusive": 1042,
+    "visual": "पुरानी तस्वीर में लिफ्ट का दरवाज़ा",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 16,
+    "beat": "reversal",
+    "first": 1042,
+    "endExclusive": 1113,
+    "visual": "फ़र्श पर छोटी उँगलियाँ",
+    "camera": "Whip to source",
+    "sound": "दबी हुई सिसकी"
+  },
+  {
+    "shot": 17,
+    "beat": "reversal",
+    "first": 1113,
+    "endExclusive": 1184,
+    "visual": "फ़र्श पर छोटी उँगलियाँ",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 18,
+    "beat": "reversal",
+    "first": 1184,
+    "endExclusive": 1255,
+    "visual": "फ़र्श पर छोटी उँगलियाँ",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 19,
+    "beat": "discovery",
+    "first": 1255,
+    "endExclusive": 1349,
+    "visual": "टॉर्च की रोशनी में डरा हुआ बच्चा",
+    "camera": "Follow action",
+    "sound": "पैनल खिसकना"
+  },
+  {
+    "shot": 20,
+    "beat": "discovery",
+    "first": 1349,
+    "endExclusive": 1442,
+    "visual": "टॉर्च की रोशनी में डरा हुआ बच्चा",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 21,
+    "beat": "proof",
+    "first": 1442,
+    "endExclusive": 1513,
+    "visual": "गेंद थामे बच्चा तस्वीर की तरफ़ इशारा करता है",
+    "camera": "Over shoulder",
+    "sound": "साँस सामान्य होती है"
+  },
+  {
+    "shot": 22,
+    "beat": "proof",
+    "first": 1513,
+    "endExclusive": 1585,
+    "visual": "गेंद थामे बच्चा तस्वीर की तरफ़ इशारा करता है",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 23,
+    "beat": "proof",
+    "first": 1585,
+    "endExclusive": 1656,
+    "visual": "गेंद थामे बच्चा तस्वीर की तरफ़ इशारा करता है",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 24,
+    "beat": "reveal",
+    "first": 1656,
+    "endExclusive": 1736,
+    "visual": "महिला की वर्दी पर शून्य का बिल्ला",
+    "camera": "Match back to clue",
+    "sound": "सन्नाटा"
+  },
+  {
+    "shot": 25,
+    "beat": "reveal",
+    "first": 1736,
+    "endExclusive": 1816,
+    "visual": "महिला की वर्दी पर शून्य का बिल्ला",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 26,
+    "beat": "reveal",
+    "first": 1816,
+    "endExclusive": 1896,
+    "visual": "महिला की वर्दी पर शून्य का बिल्ला",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 27,
+    "beat": "payoff",
+    "first": 1896,
+    "endExclusive": 1970,
+    "visual": "रिसीवर थामे चौकीदार और सुरक्षित बच्चा",
+    "camera": "Slow pullback",
+    "sound": "हल्की साँस और फ़ोन कटना"
+  },
+  {
+    "shot": 28,
+    "beat": "payoff",
+    "first": 1970,
+    "endExclusive": 2043,
+    "visual": "रिसीवर थामे चौकीदार और सुरक्षित बच्चा",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 29,
+    "beat": "payoff",
+    "first": 2043,
+    "endExclusive": 2116,
+    "visual": "रिसीवर थामे चौकीदार और सुरक्षित बच्चा",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 30,
+    "beat": "payoff",
+    "first": 2116,
+    "endExclusive": 2190,
+    "visual": "रिसीवर थामे चौकीदार और सुरक्षित बच्चा",
+    "camera": "Wider view with foreground",
+    "sound": "room tone"
+  }
+]

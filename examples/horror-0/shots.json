@@ -1,0 +1,281 @@
+[
+  {
+    "shot": 1,
+    "beat": "hook",
+    "first": 0,
+    "endExclusive": 66,
+    "visual": "खाली बिस्तर के ऊपर लाल बत्ती",
+    "camera": "Detail to wide",
+    "sound": "घंटी के दो छोटे सुर"
+  },
+  {
+    "shot": 2,
+    "beat": "hook",
+    "first": 66,
+    "endExclusive": 133,
+    "visual": "खाली बिस्तर के ऊपर लाल बत्ती",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 3,
+    "beat": "hook",
+    "first": 133,
+    "endExclusive": 199,
+    "visual": "खाली बिस्तर के ऊपर लाल बत्ती",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 4,
+    "beat": "setup",
+    "first": 199,
+    "endExclusive": 270,
+    "visual": "दीवार की घड़ी से काँपते चेहरे तक",
+    "camera": "Side pan",
+    "sound": "घड़ी की टिक टिक"
+  },
+  {
+    "shot": 5,
+    "beat": "setup",
+    "first": 270,
+    "endExclusive": 341,
+    "visual": "दीवार की घड़ी से काँपते चेहरे तक",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 6,
+    "beat": "setup",
+    "first": 341,
+    "endExclusive": 412,
+    "visual": "दीवार की घड़ी से काँपते चेहरे तक",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 7,
+    "beat": "anomaly",
+    "first": 412,
+    "endExclusive": 483,
+    "visual": "तकिए की गहरी सिलवट",
+    "camera": "Slow push",
+    "sound": "पंखे की चर्र"
+  },
+  {
+    "shot": 8,
+    "beat": "anomaly",
+    "first": 483,
+    "endExclusive": 554,
+    "visual": "तकिए की गहरी सिलवट",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 9,
+    "beat": "anomaly",
+    "first": 554,
+    "endExclusive": 625,
+    "visual": "तकिए की गहरी सिलवट",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 10,
+    "beat": "clue",
+    "first": 625,
+    "endExclusive": 691,
+    "visual": "पर्ची पर नीली स्याही",
+    "camera": "Insert and hold",
+    "sound": "काग़ज़ की सरसराहट"
+  },
+  {
+    "shot": 11,
+    "beat": "clue",
+    "first": 691,
+    "endExclusive": 758,
+    "visual": "पर्ची पर नीली स्याही",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 12,
+    "beat": "clue",
+    "first": 758,
+    "endExclusive": 824,
+    "visual": "पर्ची पर नीली स्याही",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 13,
+    "beat": "suspicion",
+    "first": 824,
+    "endExclusive": 891,
+    "visual": "दोनों बिस्तरों के बीच नर्स",
+    "camera": "Reaction close-up",
+    "sound": "धीमी साँसें"
+  },
+  {
+    "shot": 14,
+    "beat": "suspicion",
+    "first": 891,
+    "endExclusive": 957,
+    "visual": "दोनों बिस्तरों के बीच नर्स",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 15,
+    "beat": "suspicion",
+    "first": 957,
+    "endExclusive": 1024,
+    "visual": "दोनों बिस्तरों के बीच नर्स",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 16,
+    "beat": "reversal",
+    "first": 1024,
+    "endExclusive": 1090,
+    "visual": "खुली हथेली में तार के दो सिरे",
+    "camera": "Whip to source",
+    "sound": "तेज़ घंटी"
+  },
+  {
+    "shot": 17,
+    "beat": "reversal",
+    "first": 1090,
+    "endExclusive": 1157,
+    "visual": "खुली हथेली में तार के दो सिरे",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 18,
+    "beat": "reversal",
+    "first": 1157,
+    "endExclusive": 1223,
+    "visual": "खुली हथेली में तार के दो सिरे",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 19,
+    "beat": "discovery",
+    "first": 1223,
+    "endExclusive": 1294,
+    "visual": "झुर्रियों वाला काँपता हाथ",
+    "camera": "Follow action",
+    "sound": "कपड़ा खिंचने की आवाज़"
+  },
+  {
+    "shot": 20,
+    "beat": "discovery",
+    "first": 1294,
+    "endExclusive": 1365,
+    "visual": "झुर्रियों वाला काँपता हाथ",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 21,
+    "beat": "discovery",
+    "first": 1365,
+    "endExclusive": 1436,
+    "visual": "झुर्रियों वाला काँपता हाथ",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 22,
+    "beat": "proof",
+    "first": 1436,
+    "endExclusive": 1511,
+    "visual": "अम्मा की आँखों में आँसू",
+    "camera": "Over shoulder",
+    "sound": "अचानक सन्नाटा"
+  },
+  {
+    "shot": 23,
+    "beat": "proof",
+    "first": 1511,
+    "endExclusive": 1587,
+    "visual": "अम्मा की आँखों में आँसू",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 24,
+    "beat": "proof",
+    "first": 1587,
+    "endExclusive": 1662,
+    "visual": "अम्मा की आँखों में आँसू",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 25,
+    "beat": "reveal",
+    "first": 1662,
+    "endExclusive": 1751,
+    "visual": "तस्वीर में बेटे के हाथ में वही बटन",
+    "camera": "Match back to clue",
+    "sound": "एक मुलायम सुर"
+  },
+  {
+    "shot": 26,
+    "beat": "reveal",
+    "first": 1751,
+    "endExclusive": 1839,
+    "visual": "तस्वीर में बेटे के हाथ में वही बटन",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 27,
+    "beat": "reveal",
+    "first": 1839,
+    "endExclusive": 1928,
+    "visual": "तस्वीर में बेटे के हाथ में वही बटन",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 28,
+    "beat": "payoff",
+    "first": 1928,
+    "endExclusive": 2001,
+    "visual": "तस्वीर से बुझती लाल बत्ती तक",
+    "camera": "Slow pullback",
+    "sound": "स्विच की हल्की खट"
+  },
+  {
+    "shot": 29,
+    "beat": "payoff",
+    "first": 2001,
+    "endExclusive": 2074,
+    "visual": "तस्वीर से बुझती लाल बत्ती तक",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 30,
+    "beat": "payoff",
+    "first": 2074,
+    "endExclusive": 2147,
+    "visual": "तस्वीर से बुझती लाल बत्ती तक",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 31,
+    "beat": "payoff",
+    "first": 2147,
+    "endExclusive": 2220,
+    "visual": "तस्वीर से बुझती लाल बत्ती तक",
+    "camera": "Wider view with foreground",
+    "sound": "room tone"
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "shot": 1,
+    "beat": "hook",
+    "first": 0,
+    "endExclusive": 71,
+    "visual": "कटी डोर उँगलियों के बीच",
+    "camera": "Detail to wide",
+    "sound": "धागे की चट"
+  },
+  {
+    "shot": 2,
+    "beat": "hook",
+    "first": 71,
+    "endExclusive": 141,
+    "visual": "कटी डोर उँगलियों के बीच",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 3,
+    "beat": "hook",
+    "first": 141,
+    "endExclusive": 212,
+    "visual": "कटी डोर उँगलियों के बीच",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 4,
+    "beat": "setup",
+    "first": 212,
+    "endExclusive": 292,
+    "visual": "धूप में चमकती लाल साइकिल",
+    "camera": "Side pan",
+    "sound": "साइकिल की घंटी"
+  },
+  {
+    "shot": 5,
+    "beat": "setup",
+    "first": 292,
+    "endExclusive": 371,
+    "visual": "धूप में चमकती लाल साइकिल",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 6,
+    "beat": "setup",
+    "first": 371,
+    "endExclusive": 451,
+    "visual": "धूप में चमकती लाल साइकिल",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 7,
+    "beat": "anomaly",
+    "first": 451,
+    "endExclusive": 517,
+    "visual": "नीले काग़ज़ में सफ़ेद टाँके",
+    "camera": "Slow push",
+    "sound": "हवा"
+  },
+  {
+    "shot": 8,
+    "beat": "anomaly",
+    "first": 517,
+    "endExclusive": 584,
+    "visual": "नीले काग़ज़ में सफ़ेद टाँके",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 9,
+    "beat": "anomaly",
+    "first": 584,
+    "endExclusive": 650,
+    "visual": "नीले काग़ज़ में सफ़ेद टाँके",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 10,
+    "beat": "clue",
+    "first": 650,
+    "endExclusive": 721,
+    "visual": "फटा नीला काग़ज़",
+    "camera": "Insert and hold",
+    "sound": "काग़ज़ फटना"
+  },
+  {
+    "shot": 11,
+    "beat": "clue",
+    "first": 721,
+    "endExclusive": 791,
+    "visual": "फटा नीला काग़ज़",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 12,
+    "beat": "clue",
+    "first": 791,
+    "endExclusive": 862,
+    "visual": "फटा नीला काग़ज़",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 13,
+    "beat": "suspicion",
+    "first": 862,
+    "endExclusive": 935,
+    "visual": "दीये के पास छोटे हाथ",
+    "camera": "Reaction close-up",
+    "sound": "सुई और धागा"
+  },
+  {
+    "shot": 14,
+    "beat": "suspicion",
+    "first": 935,
+    "endExclusive": 1008,
+    "visual": "दीये के पास छोटे हाथ",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 15,
+    "beat": "reversal",
+    "first": 1008,
+    "endExclusive": 1083,
+    "visual": "छत की मुंडेर पर बहन",
+    "camera": "Whip to source",
+    "sound": "भीड़ थमती है"
+  },
+  {
+    "shot": 16,
+    "beat": "reversal",
+    "first": 1083,
+    "endExclusive": 1159,
+    "visual": "छत की मुंडेर पर बहन",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 17,
+    "beat": "reversal",
+    "first": 1159,
+    "endExclusive": 1234,
+    "visual": "छत की मुंडेर पर बहन",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 18,
+    "beat": "discovery",
+    "first": 1234,
+    "endExclusive": 1300,
+    "visual": "बहन से खुलती मुट्ठी तक",
+    "camera": "Follow action",
+    "sound": "डोर की चट"
+  },
+  {
+    "shot": 19,
+    "beat": "discovery",
+    "first": 1300,
+    "endExclusive": 1367,
+    "visual": "बहन से खुलती मुट्ठी तक",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 20,
+    "beat": "discovery",
+    "first": 1367,
+    "endExclusive": 1433,
+    "visual": "बहन से खुलती मुट्ठी तक",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 21,
+    "beat": "proof",
+    "first": 1433,
+    "endExclusive": 1499,
+    "visual": "मैदान में घिसटता पहिया",
+    "camera": "Over shoulder",
+    "sound": "घंटी"
+  },
+  {
+    "shot": 22,
+    "beat": "proof",
+    "first": 1499,
+    "endExclusive": 1566,
+    "visual": "मैदान में घिसटता पहिया",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 23,
+    "beat": "proof",
+    "first": 1566,
+    "endExclusive": 1632,
+    "visual": "मैदान में घिसटता पहिया",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 24,
+    "beat": "reveal",
+    "first": 1632,
+    "endExclusive": 1698,
+    "visual": "भाई की तरफ़ बढ़ता हैंडल",
+    "camera": "Match back to clue",
+    "sound": "धीमा संगीत"
+  },
+  {
+    "shot": 25,
+    "beat": "reveal",
+    "first": 1698,
+    "endExclusive": 1765,
+    "visual": "भाई की तरफ़ बढ़ता हैंडल",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 26,
+    "beat": "reveal",
+    "first": 1765,
+    "endExclusive": 1831,
+    "visual": "भाई की तरफ़ बढ़ता हैंडल",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 27,
+    "beat": "payoff",
+    "first": 1831,
+    "endExclusive": 1911,
+    "visual": "नीली पतंग बँधी लाल साइकिल",
+    "camera": "Slow pullback",
+    "sound": "दो बार घंटी"
+  },
+  {
+    "shot": 28,
+    "beat": "payoff",
+    "first": 1911,
+    "endExclusive": 1990,
+    "visual": "नीली पतंग बँधी लाल साइकिल",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 29,
+    "beat": "payoff",
+    "first": 1990,
+    "endExclusive": 2070,
+    "visual": "नीली पतंग बँधी लाल साइकिल",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  }
+]

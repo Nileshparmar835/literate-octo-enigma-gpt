@@ -1,0 +1,37 @@
+# Chowk Classic
+ 
+For script requests read STORY.md and use [write-original-story](.claude/skills/write-original-story/SKILL.md) followed by [audit-mystery](.claude/skills/audit-mystery/SKILL.md). Use these before any film-specific instructions below. Keep new outputs separate from the existing movie.
+
+Read README.md. Start with the reference sheets and identify the clue, camera view and reaction for every beat. Default to illustrated backgrounds and outlined figures. Keep voice off until requested.
+
+- [Research a Hindi fiction premise](.claude/skills/research-premise/SKILL.md)
+- [Write an everyday Hindi mystery](.claude/skills/write-hindi-fiction/SKILL.md)
+- [Plan cuts from story beats](.claude/skills/direct-storyboard/SKILL.md)
+- [Design distinct locations](.claude/skills/plan-locations/SKILL.md)
+- [Construct layered sets](.claude/skills/build-set/SKILL.md)
+- [Differentiate recurring friends](.claude/skills/design-cast/SKILL.md)
+- [Block character performances](.claude/skills/animate-acting/SKILL.md)
+- [Show the cause of an event](.claude/skills/animate-cutaway/SKILL.md)
+- [Choose lenses and framing](.claude/skills/plan-camera/SKILL.md)
+- [Stage depth cues](.claude/skills/stage-parallax/SKILL.md)
+- [Balance the finished frame](.claude/skills/light-and-composite/SKILL.md)
+- [Score travel scenes without narration](.claude/skills/score-travel/SKILL.md)
+- [Measure supplied MP4s](.claude/skills/measure-references/SKILL.md)
+- [Screen for repeated backgrounds](.claude/skills/check-backgrounds/SKILL.md)
+- [Render a vertical episode](.claude/skills/render-episode/SKILL.md)
+- [Review delivery](.claude/skills/review-episode/SKILL.md)
+- [Design believable layered geography](.claude/skills/environment-architect/SKILL.md)
+- [Direct moving layered cameras](.claude/skills/cinematic-camera-director/SKILL.md)
+- [Solve articulated grips](.claude/skills/character-rigging/SKILL.md)
+- [Direct eye and brow changes](.claude/skills/facial-expression-director/SKILL.md)
+- [Tune vehicle motion](.claude/skills/vehicle-physics/SKILL.md)
+- [Animate light changes](.claude/skills/dynamic-lighting/SKILL.md)
+- [Diagnose directional shadows](.claude/skills/shadow-simulation/SKILL.md)
+- [Stage extras](.claude/skills/crowd-animation/SKILL.md)
+- [Animate secondary motion](.claude/skills/cloth-hair-movement/SKILL.md)
+- [Vary procedural assets](.claude/skills/procedural-asset-generation/SKILL.md)
+- [Direct focus pulls](.claude/skills/depth-of-field/SKILL.md)
+- [Control directional shutter](.claude/skills/motion-blur/SKILL.md)
+- [Maintain action continuity](.claude/skills/scene-continuity/SKILL.md)
+- [Inspect visual defects](.claude/skills/visual-quality-inspector/SKILL.md)
+- [Compare against reference motion](.claude/skills/reference-similarity-analysis/SKILL.md)

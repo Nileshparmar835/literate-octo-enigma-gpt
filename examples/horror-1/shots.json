@@ -1,0 +1,254 @@
+[
+  {
+    "shot": 1,
+    "beat": "hook",
+    "first": 0,
+    "endExclusive": 66,
+    "visual": "काली चौखट पर तीन दस्तकें",
+    "camera": "Detail to wide",
+    "sound": "ठक ठक ठक"
+  },
+  {
+    "shot": 2,
+    "beat": "hook",
+    "first": 66,
+    "endExclusive": 133,
+    "visual": "काली चौखट पर तीन दस्तकें",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 3,
+    "beat": "hook",
+    "first": 133,
+    "endExclusive": 199,
+    "visual": "काली चौखट पर तीन दस्तकें",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 4,
+    "beat": "setup",
+    "first": 199,
+    "endExclusive": 291,
+    "visual": "बक्सों के बीच अकेला आदमी",
+    "camera": "Side pan",
+    "sound": "बारिश"
+  },
+  {
+    "shot": 5,
+    "beat": "setup",
+    "first": 291,
+    "endExclusive": 384,
+    "visual": "बक्सों के बीच अकेला आदमी",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 6,
+    "beat": "anomaly",
+    "first": 384,
+    "endExclusive": 450,
+    "visual": "याद में पीतल की अंगूठी वाला हाथ",
+    "camera": "Slow push",
+    "sound": "दो चोट और ठहराव"
+  },
+  {
+    "shot": 7,
+    "beat": "anomaly",
+    "first": 450,
+    "endExclusive": 517,
+    "visual": "याद में पीतल की अंगूठी वाला हाथ",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 8,
+    "beat": "anomaly",
+    "first": 517,
+    "endExclusive": 583,
+    "visual": "याद में पीतल की अंगूठी वाला हाथ",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 9,
+    "beat": "clue",
+    "first": 583,
+    "endExclusive": 662,
+    "visual": "नीचे से आती पानी की पतली धार",
+    "camera": "Insert and hold",
+    "sound": "टपकता पानी"
+  },
+  {
+    "shot": 10,
+    "beat": "clue",
+    "first": 662,
+    "endExclusive": 742,
+    "visual": "नीचे से आती पानी की पतली धार",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 11,
+    "beat": "clue",
+    "first": 742,
+    "endExclusive": 821,
+    "visual": "नीचे से आती पानी की पतली धार",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 12,
+    "beat": "suspicion",
+    "first": 821,
+    "endExclusive": 901,
+    "visual": "पीतल की कुंडी पर उँगलियाँ",
+    "camera": "Reaction close-up",
+    "sound": "धातु की खनक"
+  },
+  {
+    "shot": 13,
+    "beat": "suspicion",
+    "first": 901,
+    "endExclusive": 980,
+    "visual": "पीतल की कुंडी पर उँगलियाँ",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 14,
+    "beat": "reversal",
+    "first": 980,
+    "endExclusive": 1046,
+    "visual": "आईने में अलमारी का हिलता पल्ला",
+    "camera": "Whip to source",
+    "sound": "तीसरी दस्तक भारी"
+  },
+  {
+    "shot": 15,
+    "beat": "reversal",
+    "first": 1046,
+    "endExclusive": 1113,
+    "visual": "आईने में अलमारी का हिलता पल्ला",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 16,
+    "beat": "reversal",
+    "first": 1113,
+    "endExclusive": 1179,
+    "visual": "आईने में अलमारी का हिलता पल्ला",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 17,
+    "beat": "discovery",
+    "first": 1179,
+    "endExclusive": 1254,
+    "visual": "दीवार की दरार से आँगन तक",
+    "camera": "Follow action",
+    "sound": "ईंटें चटकना"
+  },
+  {
+    "shot": 18,
+    "beat": "discovery",
+    "first": 1254,
+    "endExclusive": 1329,
+    "visual": "दीवार की दरार से आँगन तक",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 19,
+    "beat": "discovery",
+    "first": 1329,
+    "endExclusive": 1404,
+    "visual": "दीवार की दरार से आँगन तक",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 20,
+    "beat": "proof",
+    "first": 1404,
+    "endExclusive": 1470,
+    "visual": "धूल में गिरती छत से कैमरे की स्क्रीन",
+    "camera": "Over shoulder",
+    "sound": "मलबे की गड़गड़ाहट"
+  },
+  {
+    "shot": 21,
+    "beat": "proof",
+    "first": 1470,
+    "endExclusive": 1537,
+    "visual": "धूल में गिरती छत से कैमरे की स्क्रीन",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 22,
+    "beat": "proof",
+    "first": 1537,
+    "endExclusive": 1603,
+    "visual": "धूल में गिरती छत से कैमरे की स्क्रीन",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 23,
+    "beat": "reveal",
+    "first": 1603,
+    "endExclusive": 1682,
+    "visual": "हरी साड़ी और चमकती अंगूठी का प्रतिबिंब",
+    "camera": "Match back to clue",
+    "sound": "दूर से तीन दस्तकें"
+  },
+  {
+    "shot": 24,
+    "beat": "reveal",
+    "first": 1682,
+    "endExclusive": 1762,
+    "visual": "हरी साड़ी और चमकती अंगूठी का प्रतिबिंब",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 25,
+    "beat": "reveal",
+    "first": 1762,
+    "endExclusive": 1841,
+    "visual": "हरी साड़ी और चमकती अंगूठी का प्रतिबिंब",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  },
+  {
+    "shot": 26,
+    "beat": "payoff",
+    "first": 1841,
+    "endExclusive": 1907,
+    "visual": "आँगन में भीगे बेटे और खाली चौखट पर ठहराव",
+    "camera": "Slow pullback",
+    "sound": "बारिश थमती है"
+  },
+  {
+    "shot": 27,
+    "beat": "payoff",
+    "first": 1907,
+    "endExclusive": 1974,
+    "visual": "आँगन में भीगे बेटे और खाली चौखट पर ठहराव",
+    "camera": "Hold on the reaction",
+    "sound": "room tone"
+  },
+  {
+    "shot": 28,
+    "beat": "payoff",
+    "first": 1974,
+    "endExclusive": 2040,
+    "visual": "आँगन में भीगे बेटे और खाली चौखट पर ठहराव",
+    "camera": "Insert on the key detail",
+    "sound": "room tone"
+  }
+]
