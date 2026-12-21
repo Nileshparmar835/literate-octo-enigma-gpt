@@ -1,0 +1,284 @@
+[
+  {
+    "first": 0,
+    "endExclusive": 60,
+    "scene": "ext_night",
+    "cue": 0
+  },
+  {
+    "first": 60,
+    "endExclusive": 108,
+    "scene": "hook",
+    "cue": 0
+  },
+  {
+    "first": 108,
+    "endExclusive": 171,
+    "scene": "stairs",
+    "cue": 1
+  },
+  {
+    "first": 171,
+    "endExclusive": 228,
+    "scene": "enter",
+    "cue": 1
+  },
+  {
+    "first": 228,
+    "endExclusive": 276,
+    "scene": "window_close",
+    "cue": 2
+  },
+  {
+    "first": 276,
+    "endExclusive": 324,
+    "scene": "vent_stuff",
+    "cue": 2
+  },
+  {
+    "first": 324,
+    "endExclusive": 381,
+    "scene": "hang_coat",
+    "cue": 3
+  },
+  {
+    "first": 381,
+    "endExclusive": 419,
+    "scene": "brazier_light",
+    "cue": 3
+  },
+  {
+    "first": 419,
+    "endExclusive": 443,
+    "scene": "sealed",
+    "cue": 3
+  },
+  {
+    "first": 443,
+    "endExclusive": 494,
+    "scene": "eyes_open",
+    "cue": 4
+  },
+  {
+    "first": 494,
+    "endExclusive": 542,
+    "scene": "corner_reveal",
+    "cue": 4
+  },
+  {
+    "first": 542,
+    "endExclusive": 593,
+    "scene": "tall_shape",
+    "cue": 5
+  },
+  {
+    "first": 593,
+    "endExclusive": 630,
+    "scene": "fear_face",
+    "cue": 5
+  },
+  {
+    "first": 630,
+    "endExclusive": 686,
+    "scene": "headache",
+    "cue": 6
+  },
+  {
+    "first": 686,
+    "endExclusive": 732,
+    "scene": "flame_dim",
+    "cue": 6
+  },
+  {
+    "first": 732,
+    "endExclusive": 796,
+    "scene": "morning_door",
+    "cue": 7
+  },
+  {
+    "first": 796,
+    "endExclusive": 855,
+    "scene": "chhotu_close",
+    "cue": 7
+  },
+  {
+    "first": 855,
+    "endExclusive": 918,
+    "scene": "legend",
+    "cue": 8
+  },
+  {
+    "first": 918,
+    "endExclusive": 969,
+    "scene": "chhotu_sad",
+    "cue": 8
+  },
+  {
+    "first": 969,
+    "endExclusive": 1027,
+    "scene": "sparrow_close",
+    "cue": 9
+  },
+  {
+    "first": 1027,
+    "endExclusive": 1074,
+    "scene": "sparrow_wide",
+    "cue": 9
+  },
+  {
+    "first": 1074,
+    "endExclusive": 1145,
+    "scene": "flame_gutter",
+    "cue": 10
+  },
+  {
+    "first": 1145,
+    "endExclusive": 1203,
+    "scene": "heavy_eyes",
+    "cue": 10
+  },
+  {
+    "first": 1203,
+    "endExclusive": 1269,
+    "scene": "third_night",
+    "cue": 11
+  },
+  {
+    "first": 1269,
+    "endExclusive": 1329,
+    "scene": "resolve",
+    "cue": 11
+  },
+  {
+    "first": 1329,
+    "endExclusive": 1380,
+    "scene": "approach",
+    "cue": 12
+  },
+  {
+    "first": 1380,
+    "endExclusive": 1427,
+    "scene": "dizzy_face",
+    "cue": 12
+  },
+  {
+    "first": 1427,
+    "endExclusive": 1483,
+    "scene": "crawl",
+    "cue": 13
+  },
+  {
+    "first": 1483,
+    "endExclusive": 1529,
+    "scene": "latch_high",
+    "cue": 13
+  },
+  {
+    "first": 1529,
+    "endExclusive": 1587,
+    "scene": "lota_grab",
+    "cue": 14
+  },
+  {
+    "first": 1587,
+    "endExclusive": 1634,
+    "scene": "throw",
+    "cue": 14
+  },
+  {
+    "first": 1634,
+    "endExclusive": 1680,
+    "scene": "smash",
+    "cue": 15
+  },
+  {
+    "first": 1680,
+    "endExclusive": 1725,
+    "scene": "air_rush",
+    "cue": 15
+  },
+  {
+    "first": 1725,
+    "endExclusive": 1780,
+    "scene": "figure_falls",
+    "cue": 16
+  },
+  {
+    "first": 1780,
+    "endExclusive": 1820,
+    "scene": "coat_on_floor",
+    "cue": 16
+  },
+  {
+    "first": 1820,
+    "endExclusive": 1881,
+    "scene": "reveal_wide",
+    "cue": 17
+  },
+  {
+    "first": 1881,
+    "endExclusive": 1941,
+    "scene": "compare",
+    "cue": 17
+  },
+  {
+    "first": 1941,
+    "endExclusive": 2010,
+    "scene": "doctor_say",
+    "cue": 18
+  },
+  {
+    "first": 2010,
+    "endExclusive": 2078,
+    "scene": "cutaway_a",
+    "cue": 18
+  },
+  {
+    "first": 2078,
+    "endExclusive": 2143,
+    "scene": "no_smell",
+    "cue": 19
+  },
+  {
+    "first": 2143,
+    "endExclusive": 2208,
+    "scene": "blur_vision",
+    "cue": 19
+  },
+  {
+    "first": 2208,
+    "endExclusive": 2273,
+    "scene": "mine_cage",
+    "cue": 20
+  },
+  {
+    "first": 2273,
+    "endExclusive": 2333,
+    "scene": "sparrow_link",
+    "cue": 20
+  },
+  {
+    "first": 2333,
+    "endExclusive": 2399,
+    "scene": "window_open",
+    "cue": 21
+  },
+  {
+    "first": 2399,
+    "endExclusive": 2460,
+    "scene": "aunt_peg",
+    "cue": 21
+  },
+  {
+    "first": 2460,
+    "endExclusive": 2536,
+    "scene": "final_wide",
+    "cue": 22
+  },
+  {
+    "first": 2536,
+    "endExclusive": 2597,
+    "scene": "final_ext",
+    "cue": 22
+  }
+]
