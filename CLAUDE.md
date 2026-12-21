@@ -4,7 +4,7 @@ When the user requests an animation or invokes /direct-classic, open .claude/ski
 
 # New animated episodes
 
-For a full video begin with direct-classic. Default to everyday Hindi narration (follow everyday-hindi-narration before any voice take) and the original illustrated look across all genres. Consult the relevant stage instructions below as needed. Keep existing examples intact.
+For a full video begin with direct-classic. Default to everyday Hindi narration (follow everyday-hindi-narration before any voice take) and the original illustrated look across all genres. Consult the relevant stage instructions below as needed. Render videos at 720×1280 (HD from classic.py), not 1080×1920; the user upscales in editing. Keep a FRAMING.md (per-shot camera table) and VOICE.md (voice settings) in every episode folder for later reuse. Keep existing examples intact.
 
 - [direct-classic](.claude/skills/direct-classic/SKILL.md) — Direct a new illustrated Hindi episode from a topic, script or reference clip.
 - [everyday-hindi-narration](.claude/skills/everyday-hindi-narration/SKILL.md) — Mandatory for every Hindi video: write narration in plain daily-life words (चिड़िया, कबूतर), never literary ones. Apply before recording voice.
