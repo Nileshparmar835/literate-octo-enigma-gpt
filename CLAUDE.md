@@ -4,9 +4,10 @@ When the user requests an animation or invokes /direct-classic, open .claude/ski
 
 # New animated episodes
 
-For a full video begin with direct-classic. Default to everyday Hindi narration and the original illustrated look across all genres. Consult the relevant stage instructions below as needed. Keep existing examples intact.
+For a full video begin with direct-classic. Default to everyday Hindi narration (follow everyday-hindi-narration before any voice take) and the original illustrated look across all genres. Consult the relevant stage instructions below as needed. Keep existing examples intact.
 
 - [direct-classic](.claude/skills/direct-classic/SKILL.md) — Direct a new illustrated Hindi episode from a topic, script or reference clip.
+- [everyday-hindi-narration](.claude/skills/everyday-hindi-narration/SKILL.md) — Mandatory for every Hindi video: write narration in plain daily-life words (चिड़िया, कबूतर), never literary ones. Apply before recording voice.
 - [match-classic](.claude/skills/match-classic/SKILL.md) — Keep the reference drawing and camera style consistent across genres.
 - [direct-horror](.claude/skills/direct-horror/SKILL.md) — Stage a scary story with a readable ending in the familiar illustrated style.
 - [direct-mystery](.claude/skills/direct-mystery/SKILL.md) — Stage clues, a plausible false lead and the final visual proof.
